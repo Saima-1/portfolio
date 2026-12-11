@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./images/icons8-code-100.png" type="image/x-icon">
+    <title>Saima Rashid — Full Stack Developer</title>
+</head>
+<body class="bg-[#070412] text-slate-100 selection:bg-purple-500 selection:text-white overflow-x-hidden">
+
+    <!-- Ambient Animated Background -->
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-30 top-0 start-0 backdrop-blur-xl bg-[#070412]/70 border-b border-purple-500/20 transition-all duration-300">
+        <div class="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between px-4 sm:px-6 py-3.5">
+            <a href="#home" class="flex items-center space-x-3 rtl:space-x-reverse logo group">
+                <div class="p-1.5 rounded-xl bg-purple-600/20 border border-purple-400/35 group-hover:scale-105 transition">
+                    <img src="./images/icons8-code-100.png" class="h-6 w-6 object-contain" alt="Saima Logo" />
+                </div>
+                <span class="self-center text-xl font-extrabold tracking-tight bg-gradient-to-r from-purple-300 via-fuchsia-300 to-cyan-300 bg-clip-text text-transparent">
+                    Saima.dev
+                </span>
+            </a>
+
+            <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-purple-200 rounded-xl md:hidden hover:bg-purple-900/40 focus:outline-none focus:ring-2 focus:ring-purple-500" aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/>
+                </svg>
+            </button>
+
+            <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                <ul class="font-semibold flex flex-col p-4 md:p-0 mt-4 border border-purple-500/25 rounded-2xl bg-[#110824]/95 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-transparent navbar">
+                    <li class="one">
+                        <a href="#home" class="nav-link block py-2 px-3 text-purple-200 hover:text-cyan-300 md:p-0 transition">Home</a>
+                    </li>
+                    <li class="one">
+                        <a href="#about" class="nav-link block py-2 px-3 text-purple-200 hover:text-cyan-300 md:p-0 transition">About</a>
+                    </li>
+                    <li class="one">
+                        <a href="#skills" class="nav-link block py-2 px-3 text-purple-200 hover:text-cyan-300 md:p-0 transition">Skills</a>
+                    </li>
+                    <li class="one">
+                        <a href="#craft" class="nav-link block py-2 px-3 text-purple-200 hover:text-cyan-300 md:p-0 transition">Craft</a>
+                    </li>
+                    <li class="one">
+                        <a href="#contact" class="nav-link block py-2 px-3 text-purple-200 hover:text-cyan-300 md:p-0 transition">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Full-Screen Centered Hero Section -->
+    <section id="home" class="relative z-10 min-h-screen w-full flex flex-col items-center justify-center px-4 sm:px-8 py-16 overflow-hidden">
+        <!-- Back Watermark Behind Centered Image -->
+        <div class="hero-watermark-layer select-none" aria-hidden="true">
+            <span class="hero-watermark-text">MERN STACK DEVELOPER </span>
+        </div>
+
+        <!-- Centered Image First, Then Saima Rashid Heading & Paragraph Below -->
+        <div class="relative z-10 flex flex-col items-center justify-center text-center max-w-4xl mx-auto space-y-6">
+            <div class="hero-transparent-box relative flex items-center justify-center">
+                <div class="hero-glow" aria-hidden="true"></div>
+                <img
+                    class="relative z-10 w-70 sm:w-80 md:w-96 max-h-[100vh] object-contain mx-auto hero-center-img"
+                    alt="Saima Rashid — Full Stack Developer"
+                    src="./images/Front-Facing Woman in Black Abaya (1).webp"
+                >
+            </div>
+
+            <div class="space-y-2">
+                <h1 class="sm:text-5xl text-3xl font-black tracking-tight text-white name">
+                    Hi, It's <span class="bg-gradient-to-r from-[#e9d8a6] via-purple-300 to-cyan-300 bg-clip-text text-transparent">Saima Rashid</span>.
+                </h1>
+                <p class="max-w-xl mx-auto leading-relaxed text-slate-300 text-sm sm:text-base">
+                    Full Stack Developer building responsive frontends, reliable backend logic, and modern web applications.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-1">
+                <a href="#craft">
+                    <button class="btn1"><span>Explore Projects</span></button>
+                </a>
+
+                <div class="container1">
+                    <label class="label">
+                        <input type="checkbox" class="input" />
+                        <span class="circle">
+                            <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
+                            </svg>
+                            <div class="square"></div>
+                        </span>
+                        <p class="title"><a download="Saima_Rashid_CV.pdf" href="./images/cv.pdf">Download CV</a></p>
+                        <p class="title">Open</p>
+                    </label>
+                </div>
+            </div>
+
+            <ul class="wrapper">
+                <a href="https://www.linkedin.com/in/saima-ansari-8641a4375/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                    <li class="icon facebook">
+                        <span class="tooltip">LinkedIn</span>
+                        <img src="./images/icons8-linkedin-100 (2).png" alt="LinkedIn" class="w-6 h-6 object-contain">
+                    </li>
+                </a>
+                <a href="https://github.com/Saima-1" target="_blank" rel="noreferrer" aria-label="GitHub">
+                    <li class="icon twitter">
+                        <span class="tooltip">GitHub</span>
+                        <img src="./images/icons8-github-100 (6).png" alt="GitHub" class="w-6 h-6 object-contain">
+                    </li>
+                </a>
+                <a href="#contact" aria-label="Instagram">
+                    <li class="icon instagram">
+                        <span class="tooltip">Instagram</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="1.25em" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                        </svg>
+                    </li>
+                </a>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative z-10 max-w-screen-xl mx-auto px-4 sm:px-8 py-24 reveal-section">
+        <div class="text-center mb-14">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">About Me</span>
+            <h2 class="about mt-1">Get To Know Me</h2>
+        </div>
+
+        <div class="rounded-3xl p-6 sm:p-10 bg-gradient-to-br from-[#14092b]/90 via-[#0e061f]/90 to-[#190b36]/90 border border-purple-500/25 shadow-2xl flex flex-col md:flex-row items-center gap-10 aboutbox">
+            <div class="lg:w-7/12 md:w-1/2 flex flex-col md:items-start md:text-left items-center text-center space-y-4">
+                <h3 class="sm:text-4xl text-3xl font-extrabold text-purple-300 abouttext">
+                    Full Stack Mindset
+                </h3>
+                <h4 class="heading2 text-cyan-300 font-semibold">
+                    Frontend UI • Application Logic • Cloud & Version Control
+                </h4>
+                <p class="leading-relaxed text-slate-300 text-sm sm:text-base">
+                    I am a Full Stack Developer passionate about crafting complete, responsive, and reliable web applications. Combining clean HTML, CSS, Tailwind CSS, and JavaScript interfaces with Firebase integrations and GitHub workflows, I turn ideas into practical digital products.
+                </p>
+
+                <div class="pt-3 flex flex-wrap items-center gap-4">
+                    <a href="https://github.com/Saima-1" target="_blank" rel="noreferrer">
+                        <button class="btn-github">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.99992 1.33331C7.12444 1.33331 6.25753 1.50575 5.4487 1.84078C4.63986 2.17581 3.90493 2.66688 3.28587 3.28593C2.03563 4.53618 1.33325 6.23187 1.33325 7.99998C1.33325 10.9466 3.24659 13.4466 5.89325 14.3333C6.22659 14.3866 6.33325 14.18 6.33325 14C6.33325 13.8466 6.33325 13.4266 6.33325 12.8733C4.48659 13.2733 4.09325 11.98 4.09325 11.98C3.78659 11.2066 3.35325 11 3.35325 11C2.74659 10.5866 3.39992 10.6 3.39992 10.6C4.06659 10.6466 4.41992 11.2866 4.41992 11.2866C4.99992 12.3 5.97992 12 6.35992 11.84C6.41992 11.4066 6.59325 11.1133 6.77992 10.9466C5.29992 10.78 3.74659 10.2066 3.74659 7.66665C3.74659 6.92665 3.99992 6.33331 4.43325 5.85998C4.36659 5.69331 4.13325 4.99998 4.49992 4.09998C4.49992 4.09998 5.05992 3.91998 6.33325 4.77998C6.85992 4.63331 7.43325 4.55998 7.99992 4.55998C8.56659 4.55998 9.13992 4.63331 9.66659 4.77998C10.9399 3.91998 11.4999 4.09998 11.4999 4.09998C11.8666 4.99998 11.6333 5.69331 11.5666 5.85998C11.9999 6.33331 12.2533 6.92665 12.2533 7.66665C12.2533 10.2133 10.6933 10.7733 9.20659 10.94C9.44659 11.1466 9.66659 11.5533 9.66659 12.1733C9.66659 13.0666 9.66659 13.7866 9.66659 14C9.66659 14.18 9.77325 14.3933 10.1133 14.3333C12.7599 13.44 14.6666 10.9466 14.6666 7.99998C14.6666 7.1245 14.4941 6.25759 14.1591 5.44876C13.8241 4.63992 13.333 3.90499 12.714 3.28593C12.0949 2.66688 11.36 2.17581 10.5511 1.84078C9.7423 1.50575 8.8754 1.33331 7.99992 1.33331V1.33331Z" fill="currentColor"></path>
+                            </svg>
+                            <span>View on GitHub</span>
+                        </button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:w-5/12 md:w-1/2 w-full flex justify-center">
+                <img class="w-full max-w-md h-96 sm:h-[460px] object-cover object-top rounded-2xl border border-purple-400/30 shadow-xl aboutimg" alt="Saima Workspace" src="./images/Full Stack Developer Workspace.png">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="relative z-10 max-w-screen-xl mx-auto px-4 sm:px-8 py-24 reveal-section">
+        <div class="flex flex-col items-center text-center mb-14">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">Full Stack Toolkit</span>
+            <h2 class="about mt-1">My Expertise</h2>
+            <p class="lg:w-1/2 w-full leading-relaxed text-slate-300 mt-3 text-sm sm:text-base">
+                End-to-end development capabilities spanning modern UI markup, styling systems, client-side engineering, cloud backend services, and source control.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 skills-grid">
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/html.png" alt="HTML" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">HTML (Hypertext Markup Language)</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>98%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 98%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/icons8-css-100.png" alt="CSS" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">CSS (Cascading Style Sheets)</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>95%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 95%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/icons8-js-100 (1).png" alt="JavaScript" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">JavaScript (Full Stack Logic)</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>90%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/icons8-tailwind-css-100 (1).png" alt="Tailwind CSS" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">Tailwind CSS</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>85%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/icons8-firebase-100 (1).png" alt="Firebase" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">Firebase (Backend & Auth)</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>80%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card rounded-2xl p-6 bg-[#110824]/90 border border-purple-500/25 hover:border-cyan-400/50 transition-all duration-300">
+                <div class="w-12 h-12 inline-flex items-center justify-center rounded-2xl bg-purple-500/20 border border-purple-400/30 mb-4">
+                    <img src="./images/icons8-github-100 (6).png" alt="GitHub" class="w-7 h-7 object-contain">
+                </div>
+                <h3 class="text-lg font-bold text-[#e9d8a6] mb-3">Git & GitHub</h3>
+                <div class="flex justify-between text-xs font-semibold text-purple-200 mb-1.5">
+                    <span>Proficiency</span>
+                    <span>87%</span>
+                </div>
+                <div class="w-full bg-slate-800/90 rounded-full h-2.5 overflow-hidden">
+                    <div class="skill-bar h-full rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-500 to-cyan-400" style="--target-width: 87%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craft / Projects Section -->
+   <!-- Craft / Projects Section (Videos + Repo Links) -->
+<section id="craft" class="relative z-10 max-w-screen-xl mx-auto px-4 sm:px-8 py-24 reveal-section">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">Selected Works</span>
+            <h2 class="about mt-1">Craft With Passion</h2>
+            <div class="h-1 w-24 bg-gradient-to-r from-purple-500 to-cyan-400 rounded-full mt-2"></div>
+        </div>
+        <p class="lg:w-1/2 leading-relaxed text-lg sm:text-xl text-[#e9d8a6]">
+            “Click any project card to preview details, stack, and open its repository.”
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div
+            class="crd project-trigger text-left rounded-2xl p-4 bg-[#110824]/90 border border-purple-500/25 flex flex-col justify-between cursor-pointer"
+            data-title="Car Website"
+            data-tag="Web UI • Full Stack Ready"
+            data-image="./videos/car-website.mp4"
+            data-desc="Modern automotive showcase interface with responsive grids, vehicle highlights, and smooth interactive styling."
+        >
+            <div class="relative overflow-hidden rounded-xl mb-4 aspect-[4/3] w-full bg-[#070412]">
+                <video src="./videos/sahulat.mp4" autoplay loop muted playsinline class="w-full h-full object-cover pointer-events-none"></video>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-cyan-300 font-bold">Web UI</span>
+                    <h3 class="text-base font-extrabold text-[#e9d8a6] mt-0.5">Services App</h3>
+                </div>
+                <a href="https://sahulat-frontend-ruddy.vercel.app" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-xs font-bold text-cyan-300 hover:underline shrink-0">
+                    Repo Link ↗
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="crd project-trigger text-left rounded-2xl p-4 bg-[#110824]/90 border border-purple-500/25 flex flex-col justify-between cursor-pointer"
+            data-title="Digital Clock"
+            data-tag="JavaScript • Real-Time State"
+            data-image="./videos/digital-clock.mp4"
+            data-desc="Real-time clock application built with JavaScript date/time intervals and clean digital display styling."
+        >
+            <div class="relative overflow-hidden rounded-xl mb-4 aspect-[4/3] w-full bg-[#070412]">
+                <video src="./videos/chatbox.mp4" autoplay loop muted playsinline class="w-full h-full object-cover pointer-events-none"></video>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-cyan-300 font-bold">JavaScript</span>
+                    <h3 class="text-base font-extrabold text-[#e9d8a6] mt-0.5">chatbox</h3>
+                </div>
+                <a href="https://register-frontend-rho.vercel.app" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-xs font-bold text-cyan-300 hover:underline shrink-0">
+                    Repo Link ↗
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="crd project-trigger text-left rounded-2xl p-4 bg-[#110824]/90 border border-purple-500/25 flex flex-col justify-between cursor-pointer"
+            data-title="Malai Ice Cream"
+            data-tag="Storefront • E-Commerce UI"
+            data-image="./videos/ice-cream.mp4"
+            data-desc="Dessert storefront concept featuring flavor cards, appetizing visuals, and customer-focused layout structure."
+        >
+            <div class="relative overflow-hidden rounded-xl mb-4 aspect-[4/3] w-full bg-[#070412]">
+                <video src="./videos/chat app.mp4" autoplay loop muted playsinline class="w-full h-full object-cover pointer-events-none"></video>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-cyan-300 font-bold">Storefront</span>
+                    <h3 class="text-base font-extrabold text-[#e9d8a6] mt-0.5">Chat app</h3>
+                </div>
+                <a href="https://saima-1.github.io/whatsapp-chat" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-xs font-bold text-cyan-300 hover:underline shrink-0">
+                    Repo Link ↗
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="crd project-trigger text-left rounded-2xl p-4 bg-[#110824]/90 border border-purple-500/25 flex flex-col justify-between cursor-pointer"
+            data-title="Mini MS Word"
+            data-tag="Editor App • DOM & Formatting"
+            data-image="./videos/mini-ms-word.mp4"
+            data-desc="Browser-based text editor with rich formatting controls, document editing area, and responsive workspace."
+        >
+            <div class="relative overflow-hidden rounded-xl mb-4 aspect-[4/3] w-full bg-[#070412]">
+                <video src="./videos/perfume.mp4" autoplay loop muted playsinline class="w-full h-full object-cover pointer-events-none"></video>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-cyan-300 font-bold">Editor App</span>
+                    <h3 class="text-base font-extrabold text-[#e9d8a6] mt-0.5">E-commerce website</h3>
+                </div>
+                <a href="https://saima-1.github.io/perfume-website" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-xs font-bold text-cyan-300 hover:underline shrink-0">
+                    Repo Link ↗
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Contact Section -->
+    <section id="contact" class="relative z-10 max-w-screen-xl mx-auto px-4 sm:px-8 py-24 reveal-section">
+        <div class="text-center mb-14">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">Get In Touch</span>
+            <h2 class="about mt-1">Contact Me</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <div class="lg:col-span-7 relative min-h-[340px] rounded-3xl overflow-hidden border border-purple-500/30 shadow-2xl flex items-end p-6 sm:p-8">
+                <img src="./images/contact.jpg" alt="Contact Banner" class="absolute inset-0 w-full h-full object-cover object-center opacity-45">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#070412] via-[#120729]/75 to-transparent"></div>
+
+                <div class="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-2xl bg-[#110824]/85 backdrop-blur-md border border-purple-400/25">
+                        <h3 class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">Email</h3>
+                        <a href="mailto:alihaansari126@gmail.com" class="text-sm font-semibold text-white hover:text-cyan-300 transition mt-1 block break-all">
+                            alihaansari126@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-[#110824]/85 backdrop-blur-md border border-purple-400/25">
+                        <h3 class="text-xs font-extrabold uppercase tracking-widest text-cyan-300">Phone</h3>
+                        <p class="text-sm font-semibold text-white mt-1">03490078679</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contact-form" class="lg:col-span-5 rounded-3xl p-6 sm:p-8 bg-[#110824]/90 border border-purple-500/25 shadow-xl flex flex-col justify-between space-y-4">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-extrabold text-[#e9d8a6]">Send a Message</h3>
+
+                    <div>
+                        <label for="name" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-1.5">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name" class="w-full bg-[#070412]/90 rounded-xl border border-purple-500/30 focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/30 text-sm outline-none text-white placeholder:text-slate-500 py-2.5 px-3.5 transition">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-1.5">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com" class="w-full bg-[#070412]/90 rounded-xl border border-purple-500/30 focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/30 text-sm outline-none text-white placeholder:text-slate-500 py-2.5 px-3.5 transition">
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-1.5">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Write your message..." class="w-full bg-[#070412]/90 rounded-xl border border-purple-500/30 focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/30 text-sm outline-none text-white placeholder:text-slate-500 py-2.5 px-3.5 resize-none transition"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3 px-6 rounded-xl font-extrabold text-sm text-slate-950 bg-gradient-to-r from-purple-400 via-fuchsia-300 to-cyan-300 hover:brightness-110 active:scale-[0.99] transition-all cursor-pointer shadow-lg shadow-purple-950/50">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>
